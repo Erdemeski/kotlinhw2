@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">kotlinhw2</string>
+    <string name="club_title">AVIATION CLUB</string>
+
+    <string name="member_name_label">Member Name</string>
+    <string name="member_name_hint">Enter your name</string>
+    <string name="member_country_label">Member Country</string>
+    <string name="favourite_aircraft_label">Favourite Aircraft</string>
+    <string name="default_country_text">Select Country</string>
+    <string name="default_aircraft_text">Select Aircraft</string>
+
+    <string name="change_button">Change</string>
+    <string name="share_button">Share as Text</string>
+
+    <string name="share_hello">Hello, I am</string>
+    <string name="share_from">, I am from</string>
+    <string name="share_like">, I like</string>
+</resources>
